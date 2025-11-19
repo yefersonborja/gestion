@@ -1,0 +1,5 @@
+node_modules
+.vite/
+npm_output*.log
+verification.py
+verification/
